@@ -205,7 +205,11 @@ const abdalla = {
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdalla-3077&bg_color=0b0d10&color=f2f3f5&line=ff6b2c&point=34d399&area=true&area_color=ff6b2c&hide_border=true" width="100%" alt="Abdalla Ahmed GitHub Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-hud-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-hud-light.svg" />
+    <img src="./assets/activity-hud-dark.svg" alt="Signal HUD — Live Contribution & Build Cadence Telemetry" width="100%" />
+  </picture>
 </div>
 
 <br/>

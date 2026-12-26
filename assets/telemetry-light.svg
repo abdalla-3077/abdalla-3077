@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Abdalla Ahmed Engineering Telemetry">
   <defs>
+    <linearGradient id="tbeam-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e25319" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e25319" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#e25319" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tclip-light">
+      <rect x="24" y="0" width="1152" height="110"/>
+    </clipPath>
     <style>
       .display { font-family: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
@@ -7,6 +15,11 @@
   </defs>
   <rect width="1200" height="110" fill="#e9e9e3"/>
   <rect x="24" y="1" width="1152" height="108" fill="#ffffff" stroke="#d8d8d0" stroke-width="1"/>
+  <g clip-path="url(#tclip-light)">
+    <rect x="-220" y="1" width="220" height="2" fill="url(#tbeam-light)">
+      <animate attributeName="x" from="-220" to="1220" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
   <g>
     <line x1="0" y1="10" x2="8" y2="10" stroke="#c8c8be" stroke-width="1"/>
     <line x1="0" y1="22" x2="4" y2="22" stroke="#c8c8be" stroke-width="1"/>
@@ -28,35 +41,45 @@
   
   
   <g transform="translate(46.0, 0)">
-    <rect x="0" y="18" width="5" height="5" fill="#e25319"/>
+    <rect x="0" y="18" width="5" height="5" fill="#e25319">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
     <text x="12" y="24" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#52555e">SYSTEMS SHIPPED</text>
     <text x="0" y="64" class="display" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#e25319">103+</text>
     <text x="0" y="88" class="mono" font-size="9" letter-spacing="1.1" fill="#52555e">WEB · MOBILE · DESKTOP</text>
   </g>
   <line x1="254.4" y1="1" x2="254.4" y2="109" stroke="#d8d8d0" stroke-width="1"/>
   <g transform="translate(276.4, 0)">
-    <rect x="0" y="18" width="5" height="5" fill="#059669"/>
+    <rect x="0" y="18" width="5" height="5" fill="#059669">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
     <text x="12" y="24" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#52555e">EXPERIENCE</text>
     <text x="0" y="64" class="display" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#111317">6+ YRS</text>
     <text x="0" y="88" class="mono" font-size="9" letter-spacing="1.1" fill="#52555e">SHIPPING SINCE 2020</text>
   </g>
   <line x1="484.8" y1="1" x2="484.8" y2="109" stroke="#d8d8d0" stroke-width="1"/>
   <g transform="translate(506.8, 0)">
-    <rect x="0" y="18" width="5" height="5" fill="#e25319"/>
+    <rect x="0" y="18" width="5" height="5" fill="#e25319">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
     <text x="12" y="24" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#52555e">ACTIVE USERS</text>
     <text x="0" y="64" class="display" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#059669">12K+</text>
     <text x="0" y="88" class="mono" font-size="9" letter-spacing="1.1" fill="#52555e">DISCORD &amp; WEB PLATFORMS</text>
   </g>
   <line x1="715.2" y1="1" x2="715.2" y2="109" stroke="#d8d8d0" stroke-width="1"/>
   <g transform="translate(737.2, 0)">
-    <rect x="0" y="18" width="5" height="5" fill="#059669"/>
+    <rect x="0" y="18" width="5" height="5" fill="#059669">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="1.2000000000000002s" repeatCount="indefinite"/>
+    </rect>
     <text x="12" y="24" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#52555e">AI MODEL PULLS</text>
     <text x="0" y="64" class="display" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#e25319">1.7K+</text>
     <text x="0" y="88" class="mono" font-size="9" letter-spacing="1.1" fill="#52555e">HUGGING FACE · GGUF</text>
   </g>
   <line x1="945.6" y1="1" x2="945.6" y2="109" stroke="#d8d8d0" stroke-width="1"/>
   <g transform="translate(967.6, 0)">
-    <rect x="0" y="18" width="5" height="5" fill="#e25319"/>
+    <rect x="0" y="18" width="5" height="5" fill="#e25319">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="1.6s" repeatCount="indefinite"/>
+    </rect>
     <text x="12" y="24" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#52555e">VERIFIED CERTS</text>
     <text x="0" y="64" class="display" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#111317">22+</text>
     <text x="0" y="88" class="mono" font-size="9" letter-spacing="1.1" fill="#52555e">ANTHROPIC · GOOGLE · CISCO</text>
