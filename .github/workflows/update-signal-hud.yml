@@ -1,0 +1,40 @@
+name: Update Signal HUD
+
+on:
+  schedule:
+    # Runs every day at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-hud:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live Signal HUD SVGs
+        env:
+          GH_USERNAME: abdalla-3077
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_signal_hud.py
+
+      - name: Commit & push updated assets
+        run: |
+          if git diff --quiet assets/activity-hud-dark.svg assets/activity-hud-light.svg; then
+            echo "No changes to Signal HUD assets."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-hud-dark.svg assets/activity-hud-light.svg
+          git commit -m "chore: update live signal HUD"
+          git push

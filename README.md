@@ -175,17 +175,6 @@ ollama run hf.co/abdalla-3077/Qwen2.5-0.5B-Mobile-Advisor-EG-GGUF
 
 <br/>
 
-```ts
-const abdalla = {
-  location: "Cairo, Egypt (30.04°N · UTC+2)",
-  role: "Independent Full Stack Developer & Founder @ Galaxy",
-  shippingSince: 2020,
-  domains: ["Web Platforms", "Mobile Apps", "Desktop & GNOME", "AI Workflows & Fine-Tuning", "Discord Automation"],
-  aiProviders: ["Anthropic", "OpenAI", "Groq", "Mistral", "Gemini", "Local GGUF / Unsloth"],
-  languages: ["Arabic (Native)", "English (Fluent)", "Hindi (Fluent)"],
-} as const;
-```
-
 - **Founder @ [Galaxy](https://www.galaxy-code.store/en)** — Running a software studio delivering full-stack web apps, enterprise CRMs, mobile apps, Discord automation, and cloud systems.
 - **Founder & Community Manager @ INSIGHT Community** — Built and scaled a developer & builder community from 0 to **500+ members**.
 - **Volunteer Developer @ StudyChill & StudyFlow** — Engineered high-concurrency study automation & community tools serving **2,000+ daily users**.
