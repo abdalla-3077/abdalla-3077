@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="42" viewBox="0 0 1200 42" role="img" aria-label="04 // ABOUT &amp; LEADERSHIP">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="42" fill="#07080a"/>
+  <rect x="24" y="1" width="1152" height="40" fill="#0b0d10" stroke="#262a33" stroke-width="1"/>
+  <rect x="24" y="1" width="260" height="40" fill="#ff6b2c"/>
+  <text x="42" y="25" class="mono" font-size="12" font-weight="700" letter-spacing="1.5" fill="#190903">04 // ABOUT &amp; LEADERSHIP</text>
+  <text x="1156" y="25" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.4" fill="#9ba1ad">EST. 2020 // CAIRO · COMMUNITY &amp; CERTS</text>
+</svg>
